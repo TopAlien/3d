@@ -9,6 +9,36 @@
 - 点击天体或列表项后聚焦，并展示科普介绍、直径、距日均值和公转周期。
 - 移动端自适应布局，控制台与介绍面板分层显示。
 
+## 项目预览
+
+### 太阳系模拟
+
+![太阳系轨道与行星信息面板](./docs/screenshots/solar-system-simulation.png)
+
+### Turf 地理实验室
+
+服务缓冲区：
+
+![服务缓冲区分析](./docs/screenshots/turf-service-buffer.png)
+
+面积与质心：
+
+![多边形面积与质心分析](./docs/screenshots/turf-area-centroid.png)
+
+三种中心对比：
+
+![多边形中心、质心与质量中心对比](./docs/screenshots/turf-center-comparison.png)
+
+### Cesium 工具实验室
+
+雨天场景：
+
+![Cesium 雨天场景效果](./docs/screenshots/cesium-rain-effect.png)
+
+火灾、地图下挖与地下管道组合效果：
+
+![Cesium 多种场景效果组合](./docs/screenshots/cesium-composite-effects.png)
+
 ## 命令
 
 ```bash
