@@ -1,0 +1,211 @@
+{
+  "pet_id": "kun-chick",
+  "display_name": "Kun Chick",
+  "description": "\u4e00\u53ea\u5e26\u94f6\u7070\u53d1\u578b\u3001\u9ed1\u8272\u8fde\u5e3d\u4e0a\u8863\u548c\u7bee\u7403\u7684\u50cf\u7d20\u98ce\u5c0f\u9e21 Codex \u5ba0\u7269\uff0c\u652f\u6301\u6700\u65b0\u4e5d\u72b6\u6001\u4e0e\u660e\u786e\u7684\u5de6\u53f3\u6ce8\u89c6\u65b9\u5411\u3002.",
+  "created_at": "2026-07-13T03:32:51.032666+00:00",
+  "atlas": {
+    "columns": 8,
+    "rows": 9,
+    "cell_width": 192,
+    "cell_height": 208,
+    "width": 1536,
+    "height": 1872
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "row": 0,
+      "frames": 6,
+      "purpose": "calm resting, breathing, and blinking loop"
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "frames": 8,
+      "purpose": "rightward drag movement loop"
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "frames": 8,
+      "purpose": "leftward drag movement loop"
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "frames": 4,
+      "purpose": "greeting or attention gesture"
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "frames": 5,
+      "purpose": "hover or playful jump"
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "frames": 8,
+      "purpose": "blocked, failed, or cancelled reaction"
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "frames": 6,
+      "purpose": "waiting for approval, help, or user input"
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "frames": 6,
+      "purpose": "active task work or processing"
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "frames": 6,
+      "purpose": "ready or completed output review"
+    }
+  ],
+  "layout_guides": [
+    {
+      "state": "idle",
+      "path": "references/layout-guides/idle.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running-right",
+      "path": "references/layout-guides/running-right.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running-left",
+      "path": "references/layout-guides/running-left.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "waving",
+      "path": "references/layout-guides/waving.png",
+      "width": 768,
+      "height": 208,
+      "frames": 4,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "jumping",
+      "path": "references/layout-guides/jumping.png",
+      "width": 960,
+      "height": 208,
+      "frames": 5,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "failed",
+      "path": "references/layout-guides/failed.png",
+      "width": 1536,
+      "height": 208,
+      "frames": 8,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "waiting",
+      "path": "references/layout-guides/waiting.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "running",
+      "path": "references/layout-guides/running.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    },
+    {
+      "state": "review",
+      "path": "references/layout-guides/review.png",
+      "width": 1152,
+      "height": 208,
+      "frames": 6,
+      "cell_width": 192,
+      "cell_height": 208,
+      "safe_margin_x": 18,
+      "safe_margin_y": 16,
+      "usage": "layout guide input only; do not copy visible guide lines into generated sprite strips"
+    }
+  ],
+  "references": [
+    {
+      "path": "/Users/nuomi/outsource/3d/kun-chick-upgrade/references/reference-01.png",
+      "width": 192,
+      "height": 208,
+      "mode": "RGBA",
+      "format": "PNG",
+      "source_path": "/private/tmp/kun-chick-idle-reference.png",
+      "copied_path": "/Users/nuomi/outsource/3d/kun-chick-upgrade/references/reference-01.png"
+    }
+  ],
+  "chroma_key": {
+    "hex": "#00FFFF",
+    "rgb": [
+      0,
+      255,
+      255
+    ],
+    "name": "cyan",
+    "selection": "auto",
+    "score": 209.18
+  },
+  "pet_notes": "\u4e25\u683c\u4fdd\u7559\u73b0\u6709 Kun Chick \u8eab\u4efd\uff1a\u9ec4\u8272\u5c0f\u9e21\uff0c\u94f6\u7070\u957f\u5218\u6d77\u906e\u4f4f\u4e00\u53ea\u773c\uff0c\u7ea2\u8272\u5706\u5f62\u8138\u988a\uff0c\u6a59\u8272\u5c0f\u5599\uff0c\u9ed1\u8272\u65e0\u8896\u8fde\u5e3d\u4e0a\u8863\u914d\u767d\u8272\u62bd\u7ef3\uff0c\u7070\u8272\u77ed\u88e4\u548c\u6df1\u8272\u978b\uff0c\u6a59\u8272\u7bee\u7403\u59cb\u7ec8\u4fdd\u6301\u540c\u4e00\u8bbe\u8ba1\u3002\u65b9\u5411\u52a8\u4f5c\u5fc5\u987b\u901a\u8fc7\u8eab\u4f53\u671d\u5411\u4e0e\u773c\u775b\u6ce8\u89c6\u5171\u540c\u6e05\u6670\u8868\u8fbe\u5de6\u3001\u53f3\u65b9\u5411\uff1b\u5176\u4ed6\u72b6\u6001\u4fdd\u6301\u5ba0\u7269\u8bed\u4e49\u3002",
+  "style_preset": "pixel",
+  "style_notes": "\u4fdd\u7559\u539f\u6709\u5e72\u51c0\u9ad8\u5bf9\u6bd4\u50cf\u7d20\u827a\u672f\uff0c\u8f6e\u5ed3\u7d27\u51d1\uff0c\u9002\u5408 192x208 \u5355\u683c\uff1b\u4e0d\u8981\u8f6c\u6210\u63d2\u753b\u30013D \u6216\u5e73\u6ed1\u77e2\u91cf\u98ce\u683c\u3002",
+  "style_contract": "Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `pixel`: Pixel-art-adjacent digital mascot with a chunky silhouette, simple dark outline, limited palette, flat cel shading, and visible stepped edges. User style notes: \u4fdd\u7559\u539f\u6709\u5e72\u51c0\u9ad8\u5bf9\u6bd4\u50cf\u7d20\u827a\u672f\uff0c\u8f6e\u5ed3\u7d27\u51d1\uff0c\u9002\u5408 192x208 \u5355\u683c\uff1b\u4e0d\u8981\u8f6c\u6210\u63d2\u753b\u30013D \u6216\u5e73\u6ed1\u77e2\u91cf\u98ce\u683c\u3002.",
+  "brand_name": "",
+  "brand_brief": "",
+  "brand_sources": [],
+  "pet_safe_style": "Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction.",
+  "primary_generation_skill": "$imagegen"
+}

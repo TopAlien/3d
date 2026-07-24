@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "chroma_key": {
+    "hex": "#00FFFF",
+    "rgb": [
+      0,
+      255,
+      255
+    ],
+    "threshold": 96.0
+  },
+  "rows": [
+    {
+      "state": "waiting",
+      "frames": [
+        "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/frames/waiting/00.png",
+        "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/frames/waiting/01.png",
+        "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/frames/waiting/02.png",
+        "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/frames/waiting/03.png",
+        "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/frames/waiting/04.png",
+        "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/frames/waiting/05.png"
+      ],
+      "method": "stable-slots"
+    }
+  ]
+}

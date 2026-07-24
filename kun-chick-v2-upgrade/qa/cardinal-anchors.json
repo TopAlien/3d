@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "strip": "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/decoded/look-anchors-approved.png",
+  "directions": [
+    "000",
+    "090",
+    "180",
+    "270"
+  ],
+  "errors": [],
+  "anchors": [
+    {
+      "direction": "000",
+      "source_box": [
+        0,
+        0,
+        192,
+        208
+      ],
+      "used_pixels": 23924,
+      "edge_pixels": 0,
+      "output": "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/qa/cardinal-approved-check/000.png"
+    },
+    {
+      "direction": "090",
+      "source_box": [
+        192,
+        0,
+        384,
+        208
+      ],
+      "used_pixels": 24346,
+      "edge_pixels": 0,
+      "output": "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/qa/cardinal-approved-check/090.png"
+    },
+    {
+      "direction": "180",
+      "source_box": [
+        384,
+        0,
+        576,
+        208
+      ],
+      "used_pixels": 23351,
+      "edge_pixels": 0,
+      "output": "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/qa/cardinal-approved-check/180.png"
+    },
+    {
+      "direction": "270",
+      "source_box": [
+        576,
+        0,
+        768,
+        208
+      ],
+      "used_pixels": 22930,
+      "edge_pixels": 0,
+      "output": "/Users/nuomi/outsource/3d/kun-chick-v2-upgrade/qa/cardinal-approved-check/270.png"
+    }
+  ]
+}

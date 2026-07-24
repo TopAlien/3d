@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "row": 9,
+  "reviewed_by": "parent",
+  "directions": [
+    {"degree": "000", "verdict": "pass", "reason": "双瞳位于眼白上缘，头部轻抬，明确朝上。"},
+    {"degree": "022.5", "verdict": "pass", "reason": "瞳孔从上向右连续移动，头部开始轻微右转。"},
+    {"degree": "045", "verdict": "pass", "reason": "眼神与喙尖位于右上象限，处于上与右的中间姿态。"},
+    {"degree": "067.5", "verdict": "pass", "reason": "右向特征增强且仍保留轻微上向眼神。"},
+    {"degree": "090", "verdict": "pass", "reason": "双瞳与喙尖明确位于头部中心右侧。"},
+    {"degree": "112.5", "verdict": "pass", "reason": "从正右连续转为右下，眼睑和头部开始下沉。"},
+    {"degree": "135", "verdict": "pass", "reason": "眼神、喙尖和头部姿态清楚位于右下象限。"},
+    {"degree": "157.5", "verdict": "pass", "reason": "接近向下但仍保留右向分量，可与 180 连续衔接。"}
+  ],
+  "continuity": {
+    "verdict": "pass",
+    "reason": "八个姿态的瞳孔、眼睑、头部与上身逐步变化；双脚、基线、尺度和画面左侧篮球保持稳定，无反向、跳边或身份漂移。"
+  }
+}

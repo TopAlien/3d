@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "row": 10,
+  "reviewed_by": "parent",
+  "directions": [
+    {"degree": "180", "verdict": "pass", "reason": "双瞳位于眼白下缘，头部正面低下，眼睛与喙保持可见。"},
+    {"degree": "202.5", "verdict": "pass", "reason": "从正下向画面左侧移动一个小步骤，仍以低头为主且没有转背。"},
+    {"degree": "225", "verdict": "pass", "reason": "眼神、喙尖和头部姿态进入左下象限，保持正面三分之四视角。"},
+    {"degree": "247.5", "verdict": "pass", "reason": "左向特征继续增强，同时仍保留向下分量。"},
+    {"degree": "270", "verdict": "pass", "reason": "双瞳与喙尖明确位于头部中心左侧。"},
+    {"degree": "292.5", "verdict": "pass", "reason": "从正左连续向左上过渡，眼神开始抬高。"},
+    {"degree": "315", "verdict": "pass", "reason": "眼神与头部清楚位于左上象限。"},
+    {"degree": "337.5", "verdict": "pass", "reason": "接近向上但仍保留左向分量，可作为 000 前一步。"}
+  ],
+  "continuity": {
+    "verdict": "pass",
+    "reason": "157.5 到 180 保持正面可见眼睛并连续下沉，337.5 到 000 自然闭环；篮球始终固定在画面左侧，尺度、基线和下身锚点稳定。"
+  }
+}
